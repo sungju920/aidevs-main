@@ -1,0 +1,49 @@
+# Python virtual environments
+.venv/
+.venv_backup/
+venv/
+ENV/
+env/
+data/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local environment and secrets
+.env
+.env.*
+.envrc
+.envcopy
+*.env.local
+**/.env copy
+.env.docker
+!.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+credentials.*
+secrets.*
+service-account*.json
+
+# Editor and OS files
+.idea/
+Thumbs.db
+.DS_Store
+
+# Runtime logs and temporary files
+*.log
+tmp/
+temp/
+
+# Local instructor-only materials
+00_course-guide/04_instructor-guide/
